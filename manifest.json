@@ -20,6 +20,10 @@
         "storage"
     ],
 
+    "host_permissions": [
+        "https://storage.googleapis.com/biggest_bucket/annotations/*"
+    ],
+
     "optional_permissions": [
         "downloads"
     ],
